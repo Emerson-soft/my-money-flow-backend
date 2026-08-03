@@ -1,20 +1,20 @@
 {
   "version": 2,
-  "dgSpecHash": "x0h1SxCgCDw=",
+  "dgSpecHash": "UFgl36CRj0w=",
   "success": true,
-  "projectFilePath": "/home/emers/infra-mone-flow/backend/backend.csproj",
+  "projectFilePath": "/src/backend.csproj",
   "expectedPackageFiles": [
-    "/home/emers/.nuget/packages/microsoft.aspnetcore.openapi/10.0.10/microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
-    "/home/emers/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+    "/root/.nuget/packages/microsoft.aspnetcore.openapi/10.0.10/microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
+    "/root/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "/home/emers/infra-mone-flow/backend/backend.csproj",
+      "projectPath": "/src/backend.csproj",
       "warningLevel": 1,
-      "filePath": "/home/emers/infra-mone-flow/backend/backend.csproj",
+      "filePath": "/src/backend.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"
