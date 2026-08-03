@@ -1,30 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "/home/emers/money-flow/backend/backend.csproj": {}
+    "/src/backend.csproj": {}
   },
   "projects": {
-    "/home/emers/money-flow/backend/backend.csproj": {
+    "/src/backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/emers/money-flow/backend/backend.csproj",
+        "projectUniqueName": "/src/backend.csproj",
         "projectName": "backend",
-        "projectPath": "/home/emers/money-flow/backend/backend.csproj",
-        "packagesPath": "/home/emers/.nuget/packages/",
-        "outputPath": "/home/emers/money-flow/backend/obj/",
+        "projectPath": "/src/backend.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/src/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/emers/.nuget/NuGet/NuGet.Config"
+          "/root/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "/usr/lib/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net10.0": {
+            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -39,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "Microsoft.AspNetCore.OpenApi": {
@@ -69,7 +70,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.110/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.302/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
