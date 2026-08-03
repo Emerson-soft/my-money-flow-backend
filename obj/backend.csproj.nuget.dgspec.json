@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/emers/money-flow/backend/backend.csproj": {}
+    "/home/emers/infra-mone-flow/backend/backend.csproj": {}
   },
   "projects": {
-    "/home/emers/money-flow/backend/backend.csproj": {
+    "/home/emers/infra-mone-flow/backend/backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/emers/money-flow/backend/backend.csproj",
+        "projectUniqueName": "/home/emers/infra-mone-flow/backend/backend.csproj",
         "projectName": "backend",
-        "projectPath": "/home/emers/money-flow/backend/backend.csproj",
+        "projectPath": "/home/emers/infra-mone-flow/backend/backend.csproj",
         "packagesPath": "/home/emers/.nuget/packages/",
-        "outputPath": "/home/emers/money-flow/backend/obj/",
+        "outputPath": "/home/emers/infra-mone-flow/backend/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/emers/.nuget/NuGet/NuGet.Config"
